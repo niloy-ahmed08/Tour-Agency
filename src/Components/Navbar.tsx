@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, NavLink, useLocation } from "react-router";
+import { Link, NavLink, useLocation,  } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { HiOutlineMenuAlt4, HiOutlineX } from "react-icons/hi";
 import { LuCompass } from "react-icons/lu";
@@ -10,15 +10,17 @@ type NavItem = {
   to: string;
 };
 
+
 const NAV_LINKS: NavItem[] = [
   { label: "Home", to: "/" },
   { label: "Destinations", to: "/destinations" },
   { label: "Packages", to: "/packages" },
- 
   { label: "Visa Services", to: "/visa" },
   { label: "About Us", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
+
+
 
 /** Demo number only. Replace with the agency WhatsApp line before launch. */
 const WHATSAPP_HREF =
@@ -89,41 +91,32 @@ export function Navbar() {
           aria-label="WanderWay, home"
           className={`flex items-center gap-3 ${focusRing}`}
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-[#EAEAEA] text-[#111111] transition-colors duration-200 hover:border-[#111111]">
-            <LuCompass className="h-[17px] w-[17px]" aria-hidden="true" />
-          </span>
-          <span className="flex flex-col">
-            <span className="font-serif text-[1.45rem] font-medium leading-none tracking-[-0.02em] text-[#111111]">
-              WanderWay
-            </span>
-            <span className="mt-1.5 hidden text-[10px] uppercase tracking-[0.2em] text-[#777777] sm:block">
-              Explore More. Experience More.
-            </span>
-          </span>
+         <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58A45] text-lg font-bold text-white">
+                W
+              </span>
+              <span className="text-xl font-bold tracking-wide">
+                Wander<span className="text-[#D6B477]">Way.</span>
+              </span>
         </Link>
-
-        <nav className="hidden items-center gap-7 xl:flex" aria-label="Primary">
-          {NAV_LINKS.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              end={link.to === "/"}
-              className={({ isActive }) => navLinkClass(isActive)}
-            >
-              {({ isActive }) => (
-                <>
-                  {link.label}
-                  <span
-                    className={`absolute -bottom-2 left-0 h-px bg-[#111111] transition-all duration-300 ${
-                      isActive ? "w-full" : "w-0 group-hover:w-full"
-                    }`}
-                    aria-hidden="true"
-                  />
-                </>
-              )}
-            </NavLink>
-          ))}
-        </nav>
+            {NAV_LINKS.map((link) => (
+  <NavLink
+    key={link.to}
+    to={link.to}
+    end={link.to === "/"}
+    className={({ isActive }) => navLinkClass(isActive)}
+  >
+    {({ isActive }) => (
+      <>
+        {link.label}
+        <span
+          className={`absolute -bottom-2 left-0 h-px bg-[#111111] transition-all duration-300 ${
+            isActive ? "w-full" : "w-0 group-hover:w-full"
+          }`}
+        />
+      </>
+    )}
+  </NavLink>
+))}
 
         <div className="flex items-center gap-5">
           <a
