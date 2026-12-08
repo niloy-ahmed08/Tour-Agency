@@ -4,7 +4,7 @@
 
 import { Link } from "react-router";
 import {
-  LuArrowUpRight,
+  
   LuMapPin,
   LuPhone,
   LuMail,

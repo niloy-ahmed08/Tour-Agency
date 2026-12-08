@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation,  } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { HiOutlineMenuAlt4, HiOutlineX } from "react-icons/hi";
-import { LuCompass } from "react-icons/lu";
 import { FaWhatsapp } from "react-icons/fa";
 
 type NavItem = {
@@ -91,7 +90,7 @@ export function Navbar() {
           aria-label="WanderWay, home"
           className={`flex items-center gap-3 ${focusRing}`}
         >
-         <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58A45] text-lg font-bold text-white">
+          <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#B58A45] text-lg font-bold text-white">
                 W
               </span>
               <span className="text-xl font-bold tracking-wide">
@@ -131,7 +130,7 @@ export function Navbar() {
           </a>
 
           <Link
-            to="/booking"
+            to="/visa"
             className={`hidden bg-[#111111] px-4 py-2.5 text-[12px] font-medium uppercase tracking-[0.14em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#333333] xl:inline-flex ${focusRing}`}
           >
             Plan Your Trip
@@ -195,7 +194,7 @@ export function Navbar() {
 
               <div className="mt-5 flex flex-col gap-3 sm:flex-row">
                 <Link
-                  to="/booking"
+                  to="/visa"
                   onClick={closeMenu}
                   className={`inline-flex items-center justify-center bg-[#111111] px-4 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#333333] ${focusRing}`}
                 >

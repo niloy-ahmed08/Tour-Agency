@@ -5,9 +5,7 @@ import {
   LuArrowUpRight,
   LuMapPin,
   LuStar,
-  LuPackage,
-  LuLandmark,
-  LuClock3,
+
 } from "react-icons/lu";
 
 type Destination = {
