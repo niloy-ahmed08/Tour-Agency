@@ -36,7 +36,7 @@ const Footer = () => {
 
             <p className="mt-4 max-w-xs text-[13px] leading-6 text-gray-300">
               Discover new destinations, plan meaningful journeys, and travel
-              with confidence. We're here to make every journey easier.
+              with confidence. We're Here to make every journey easier.
             </p>
 
             <div className="mt-5 flex items-center gap-3">
@@ -123,7 +123,7 @@ const Footer = () => {
 
               <li className="flex items-center gap-3">
                 <LuPhone className="shrink-0 text-[#D6B477]" size={17} />
-                <span>+880 1XXX-XXXXXX</span>
+                <span>+8812xxxxxx</span>
               </li>
 
               <li className="flex items-center gap-3">
